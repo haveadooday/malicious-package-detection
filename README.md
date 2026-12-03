@@ -106,6 +106,13 @@ flowchart LR
 
 ```
 .
+├── extractor/             특징 추출기 (정적 · 동적 · 이름 특징, 테스트 포함)
+├── pipeline/
+│   ├── stage1/            수집 · 특징 추출 · 1단계 채점
+│   ├── ops/               2단계 대기열 · 샌드박스 실행기 · 격리 규칙
+│   ├── stage2/            동적 특징 · 토큰 CNN · 결합 판정
+│   ├── measurement/       운영 집계 · 재현성 검증 · GuardDog 비교
+│   └── docs/              2단계 설계 문서
 ├── docs/
 │   ├── preregistration/   시험 전에 고정한 평가 계획과 시험 세트 열람 기록
 │   ├── reports/           검증 실험 보고서
@@ -120,7 +127,9 @@ flowchart LR
 └── results/               실험별 집계 결과 (csv, json)
 ```
 
-각 폴더의 자세한 내용은 [`scripts/README.md`](scripts/README.md)와 [`results/README.md`](results/README.md)에 정리했습니다.
+각 폴더의 자세한 내용은 [`pipeline/README.md`](pipeline/README.md), [`extractor/README.md`](extractor/README.md), [`scripts/README.md`](scripts/README.md), [`results/README.md`](results/README.md)에 정리했습니다.
+
+`scripts/`와 `results/`는 모델을 만들고 평가한 오프라인 실험이고, `pipeline/`과 `extractor/`는 실제 저장소 유입에 연결해 돌린 코드입니다.
 
 ---
 
@@ -132,9 +141,10 @@ flowchart LR
 - 학습된 모델 가중치와 판정 기준값 파일
 - 악성 패키지 원본과 샌드박스 실행 결과 원본
 - 클러스터 실행 로그
+- 검토 사이트 코드와 운영 규칙 문서 (운영 중인 서비스의 보안을 위해)
 
 그래서 스크립트는 그대로 실행되지 않습니다. 실험을 **어떻게** 했는지 확인하는 용도로 봐 주세요.
-경로에 보이는 `ACCOUNT`, `USER`는 자리표시입니다.
+경로와 설정에 보이는 `ACCOUNT`, `USER`, `<SERVER>`, `<IP>`는 자리표시입니다.
 
 ---
 

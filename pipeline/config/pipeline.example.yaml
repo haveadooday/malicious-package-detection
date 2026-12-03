@@ -1,0 +1,106 @@
+# 예시 설정 — 실제 값은 넣지 않는다. 실제 파일(같은 폴더의 .yaml)은 저장소에 올리지 않는다.
+http:
+  user_agent: '<사용자 에이전트: 도구 이름만>'
+  timeout_seconds: 60
+  retries: 3
+  max_archive_bytes: 52428800
+  max_packument_bytes: 31457280
+rate_limit_min_interval:
+  pypi.org: 0.5
+  files.pythonhosted.org: 0.5
+  registry.npmjs.org: 0.34
+  replicate.npmjs.com: 2.0
+  rubygems.org: 0.5
+  index.rubygems.org: 0.5
+feeds:
+  pypi:
+    updates_rss: https://pypi.org/rss/updates.xml
+    packages_rss: https://pypi.org/rss/packages.xml
+    json_api: https://pypi.org/pypi/{name}/{version}/json
+    poll_seconds: 120
+    file_policy: one_per_release
+  npm:
+    changes: https://replicate.npmjs.com/_changes
+    packument: https://registry.npmjs.org/{name}
+    poll_seconds: 30
+    changes_limit: 500
+  gem:
+    just_updated: https://rubygems.org/api/v1/activity/just_updated.json
+    latest: https://rubygems.org/api/v1/activity/latest.json
+    poll_seconds: 300
+name_features:
+  npm_scope_form: at_at
+  bundle: /srv/detect/src_review/name_bundle
+extractor:
+  repo: <추출기 저장소 주소>
+  commit: 240981487e787b34d623b3254beb1eae316aa63c
+  path: /srv/detect/extractor/feature-2409814
+  sha256sums: /srv/detect/validation/report/selected_extractor_SHA256SUMS.txt
+  python: /opt/detect/venv_feat/bin/python
+  env:
+    tree-sitter: 0.26.0
+    tree-sitter-javascript: 0.25.0
+    tree-sitter-ruby: 0.23.1
+    yara-python: 4.5.4
+    pandas: 2.3.3
+    pyarrow: 26.0.0
+    numpy: 2.5.4
+    rapidfuzz: 3.14.6
+  workers: 6
+  task_timeout_seconds: 180
+model:
+  path: /srv/detect/inputs/b_static_name_37_full.cbm
+  sha256: f0be4771e3367ba5f595e24a16bd55270bc5bfeb2f7725dfcb0e475ca88a8773
+  python: /opt/detect/venv_detect/bin/python
+  na_cat: __MISSING__
+  numeric_dtype: float32
+thresholds_file: /srv/detect/config/thresholds.yaml
+threshold_changelog: /srv/detect/config/threshold_changelog.csv
+paths:
+  data: /srv/detect/data
+  downloads: /srv/detect/data/downloads
+  db: /srv/detect/data/state.sqlite
+  logs: /srv/detect/logs
+  reports: /srv/detect/reports
+review:
+  priority_total: 15
+  priority_quota:
+    npm: 9
+    pypi: 5
+    gem: 1
+  random_total: 5
+  dedup: eco_name_max_score
+  rule_version: 2
+  rule_v2_from: '2026-11-25'
+retention:
+  keep_tiers:
+  - 1
+  tier1_keep_days: 2
+caps_policy: skip_and_record
+stop_conditions:
+  extract_fail_rate_max: 0.05
+  extract_fail_min_attempts: 100
+  error_logs_per_hour_max: 10
+  poll_errors_per_hour_max: 60
+disk_min_free_gib: 60
+not_found_policy: fail_and_flag
+review_db: /path/to/review.sqlite
+dynamic:
+  run_allowed: true
+  network_policy: allow_logged
+  workers: 1
+  timeout_s: 300
+  kill_after_s: 330
+  cpus: 2
+  memory: 4g
+  pids_limit: 4096
+  min_free_gib: 65
+  analysis_image: gcr.io/ossf-malware-analysis/analysis@sha256:1f3104f3f0cfddeaf62f0952d663e129cb5efe38486766e676fb926fa84c4c27
+  sandbox_image: gcr.io/ossf-malware-analysis/dynamic-analysis@sha256:d90cdfac786491580614b9cefd0d12223131528c476de331842336c145bef5a7
+  static_image_record: gcr.io/ossf-malware-analysis/static-analysis@sha256:4090d93047421928630df0bd9a54ad38bdff681ff2cfb0dfd112f1d9ed1efdec
+  pinned_on: '2026-11-25'
+  nopull: true
+  container_cache_volume: pkgsbx-containers
+  work_dir: /var/lib/pkgsbx/jobs
+  results_dir: /srv/detect/data/dynamic_results
+  max_result_bytes: 67108864

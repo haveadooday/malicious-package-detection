@@ -1,0 +1,6 @@
+rapidfuzz
+pytest
+tree-sitter
+tree-sitter-javascript
+tree-sitter-ruby
+yara-python
