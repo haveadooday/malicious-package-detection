@@ -1,0 +1,57 @@
+{
+  "scheme": "C_train_zscore",
+  "n_boot": 1000,
+  "seed": 42,
+  "rows": 113251,
+  "dev_only": true,
+  "coefs_fold0": {
+    "원래|86피처": [
+      1.9047,
+      2.6066,
+      5.564
+    ],
+    "원래|88피처": [
+      1.7507,
+      2.7272,
+      5.1508
+    ],
+    "중복 제외|86피처": [
+      1.9047,
+      2.6066,
+      5.564
+    ],
+    "중복 제외|88피처": [
+      1.7507,
+      2.7272,
+      5.1508
+    ],
+    "폴드별 어휘|86피처": [
+      1.8346,
+      2.6993,
+      5.2112
+    ],
+    "폴드별 어휘|88피처": [
+      1.6811,
+      2.8733,
+      4.7823
+    ],
+    "둘 다|86피처": [
+      1.8346,
+      2.6993,
+      5.2112
+    ],
+    "둘 다|88피처": [
+      1.6811,
+      2.8733,
+      4.7823
+    ]
+  },
+  "inputs": {
+    "size_control_hg/size_control/dev_oof_cat86_subset.parquet": "5e4c02fa0d408e90e43b89de71f880b44c551d45c1c0a8fc3f2f7b1725198f26",
+    "size_control_hg/size_control/dev_oof_cat88_size.parquet": "7be4347118ac2d3e18a85d47a4ff15151d3521e88e3cae9337bfeee8d28113a7",
+    "dup_audit/token_hashes.parquet": "3fb7fd175d7be4342f42b4abe34fc8e1304ed8b715d236459a7ff8980ec7027d",
+    "cnn_980103/cnn1d.parquet": "4a66694e4b97dc860a54858ad06005402a7693c0d069b4d6ed369eda4d5350a2",
+    "cnn_980508/cnn1d.parquet": "8dba9b2085c9f70619a418d750924b1104dfdfd4a883488ef0c24d7f94936ab6"
+  },
+  "note": "88피처 = 86 + seq_len + oov_ratio. 두 기준 모두 같은 113,251행."
+}

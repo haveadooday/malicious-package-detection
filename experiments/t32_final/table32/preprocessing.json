@@ -1,0 +1,147 @@
+{
+  "per_model": {
+    "catboost": [
+      "범주형 static_parse_method 를 CatBoost native 로 전달(결측=__MISSING__)",
+      "수치 결측은 CatBoost 가 자체 처리"
+    ],
+    "lightgbm": [
+      "범주형 static_parse_method 를 정수 코드화(학습 폴드 4개 범주, 미지=-1)",
+      "수치 결측은 라이브러리 native 처리 (대치 없음)"
+    ],
+    "xgboost": [
+      "범주형 static_parse_method 를 정수 코드화(학습 폴드 4개 범주, 미지=-1)",
+      "수치 결측은 라이브러리 native 처리 (대치 없음)"
+    ],
+    "histgb": [
+      "범주형 static_parse_method 를 정수 코드화(학습 폴드 4개 범주, 미지=-1)",
+      "수치 결측은 라이브러리 native 처리 (대치 없음)"
+    ],
+    "extra_trees": [
+      "범주형 static_parse_method 를 정수 코드화(학습 폴드 4개 범주, 미지=-1)",
+      "수치 결측을 **학습 폴드 중위수**로 대치 (전량결측 열은 0)"
+    ],
+    "random_forest": [
+      "범주형 static_parse_method 를 정수 코드화(학습 폴드 4개 범주, 미지=-1)",
+      "수치 결측을 **학습 폴드 중위수**로 대치 (전량결측 열은 0)"
+    ],
+    "logistic_regression": [
+      "범주형 static_parse_method 를 정수 코드화(학습 폴드 4개 범주, 미지=-1)",
+      "수치 결측을 **학습 폴드 중위수**로 대치 (전량결측 열은 0)",
+      "학습 폴드 평균·표준편차로 표준화",
+      "범주형을 one-hot 4열로 확장"
+    ],
+    "naive_bayes": [
+      "범주형 static_parse_method 를 정수 코드화(학습 폴드 4개 범주, 미지=-1)",
+      "수치 결측을 **학습 폴드 중위수**로 대치 (전량결측 열은 0)"
+    ],
+    "mlp": [
+      "범주형 static_parse_method 를 정수 코드화(학습 폴드 4개 범주, 미지=-1)",
+      "수치 결측을 **학습 폴드 중위수**로 대치 (전량결측 열은 0)",
+      "학습 폴드 평균·표준편차로 표준화",
+      "범주형을 one-hot 4열로 확장"
+    ],
+    "knn": [
+      "범주형 static_parse_method 를 정수 코드화(학습 폴드 4개 범주, 미지=-1)",
+      "수치 결측을 **학습 폴드 중위수**로 대치 (전량결측 열은 0)",
+      "학습 폴드 평균·표준편차로 표준화",
+      "범주형을 one-hot 4열로 확장"
+    ],
+    "isolation_forest": [
+      "범주형 static_parse_method 를 정수 코드화(학습 폴드 4개 범주, 미지=-1)",
+      "수치 결측을 **학습 폴드 중위수**로 대치 (전량결측 열은 0)"
+    ],
+    "isolation_forest_benign": [
+      "범주형 static_parse_method 를 정수 코드화(학습 폴드 4개 범주, 미지=-1)",
+      "수치 결측을 **학습 폴드 중위수**로 대치 (전량결측 열은 0)"
+    ],
+    "svm_rbf": [
+      "별도 잡 svm_full.py: 중위수 대치 -> 학습 폴드 표준화 -> static_parse_method one-hot(89열), SVC(rbf, C=1.0, gamma=scale), decision_function",
+      "출처 svm_full/dev_oof_svm_rbf_full.parquet sha256 6bd1e0e6eee43ebdb3235e9ec7321d9323f0a2f4e42d927a297e3a1afd110a46"
+    ]
+  },
+  "lr_max_iter": 1000,
+  "lr_convergence_warnings": 0,
+  "seed": 42,
+  "folds": "release_v2 5겹 그대로",
+  "threshold_rule": "FPR<=limit을 만족하는 가장 낮은 점수. 경보 규칙 score >= threshold. 동점 행은 쪼개지 않는다. 만족하는 점수가 없으면 +inf.",
+  "feature_list_sha256": "ba59efc524f0c1408417bce914e307b591811d0af74c3693089a976099dbffe0",
+  "missing_libraries": [],
+  "feature_groups": {
+    "name7": [
+      "name_min_levenshtein",
+      "name_norm_levenshtein",
+      "name_jaccard_max",
+      "name_keyboard_typo",
+      "name_contains_popular",
+      "name_length",
+      "name_digit_hyphen_ratio"
+    ],
+    "parse_narrow": [
+      "static_parse_error_nodes",
+      "static_parse_error_ratio"
+    ],
+    "parse_wide": [
+      "static_parse_error_nodes",
+      "static_parse_error_ratio",
+      "static_parse_method",
+      "static_files_parsed",
+      "static_files_truncated",
+      "static_text_truncated"
+    ],
+    "dyn_is_missing": [
+      "dyn_is_missing"
+    ],
+    "dyn_all": [
+      "dyn_inst_ext_domain_count",
+      "dyn_inst_unique_ip_count",
+      "dyn_inst_dns_count",
+      "dyn_inst_nonstd_port",
+      "dyn_inst_command_count",
+      "dyn_inst_shell_exec",
+      "dyn_inst_socket_count",
+      "dyn_inst_file_read_count",
+      "dyn_inst_file_write_count",
+      "dyn_inst_file_delete_count",
+      "dyn_inst_write_outside_count",
+      "dyn_inst_sensitive_access",
+      "dyn_inst_etc_passwd_access",
+      "dyn_inst_stdout_len",
+      "dyn_inst_stderr_len",
+      "dyn_imp_ext_domain_count",
+      "dyn_imp_unique_ip_count",
+      "dyn_imp_dns_count",
+      "dyn_imp_nonstd_port",
+      "dyn_imp_command_count",
+      "dyn_imp_shell_exec",
+      "dyn_imp_socket_count",
+      "dyn_imp_file_read_count",
+      "dyn_imp_file_write_count",
+      "dyn_imp_file_delete_count",
+      "dyn_imp_write_outside_count",
+      "dyn_imp_sensitive_access",
+      "dyn_imp_etc_passwd_access",
+      "dyn_imp_stdout_len",
+      "dyn_imp_stderr_len",
+      "dyn_exec_ext_domain_count",
+      "dyn_exec_unique_ip_count",
+      "dyn_exec_dns_count",
+      "dyn_exec_nonstd_port",
+      "dyn_exec_command_count",
+      "dyn_exec_shell_exec",
+      "dyn_exec_socket_count",
+      "dyn_exec_file_read_count",
+      "dyn_exec_file_write_count",
+      "dyn_exec_file_delete_count",
+      "dyn_exec_write_outside_count",
+      "dyn_exec_sensitive_access",
+      "dyn_exec_etc_passwd_access",
+      "dyn_exec_stdout_len",
+      "dyn_exec_stderr_len",
+      "dyn_inst_present",
+      "dyn_imp_present",
+      "dyn_exec_present",
+      "dyn_is_missing"
+    ]
+  },
+  "dev_only": true
+}

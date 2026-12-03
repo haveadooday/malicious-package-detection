@@ -1,0 +1,33 @@
+{
+  "scheme": "C_train_zscore",
+  "meta": "LOFO logistic L2=1.0",
+  "five": [
+    "catboost",
+    "random_forest",
+    "mlp",
+    "svm_rbf",
+    "logistic_regression"
+  ],
+  "n_boot": 1000,
+  "seed": 42,
+  "rows": 117241,
+  "dev_only": true,
+  "coef_fold0_5": [
+    1.1996,
+    2.3369,
+    2.866,
+    0.1805,
+    0.7837,
+    -0.9461
+  ],
+  "coef_fold0_6": [
+    1.2589,
+    1.586,
+    2.4983,
+    0.1056,
+    0.9119,
+    -0.9081,
+    1.0502
+  ],
+  "gate_catboost_vs_frozen_a_maxabs": 0.0
+}

@@ -1,0 +1,105 @@
+{
+  "static_cols": [
+    "static_b64_blob_count",
+    "static_code_file_count",
+    "static_decode_api_count",
+    "static_dynamic_import_count",
+    "static_entropy_max",
+    "static_entropy_mean",
+    "static_exec_eval_count",
+    "static_file_count",
+    "static_files_parsed",
+    "static_files_truncated",
+    "static_guarddog_available",
+    "static_has_binary",
+    "static_init_has_code",
+    "static_longest_string_len",
+    "static_max_code_file_bytes",
+    "static_max_code_file_ratio",
+    "static_network_api_count",
+    "static_oversize_max_bytes",
+    "static_oversize_skipped",
+    "static_parse_error_nodes",
+    "static_parse_error_ratio",
+    "static_parse_failed_files",
+    "static_setup_present",
+    "static_string_entropy_max",
+    "static_subprocess_count",
+    "static_text_truncated",
+    "static_toplevel_stmt_count",
+    "static_yara_available",
+    "static_yara_hit_count",
+    "static_yara_hit_exfil",
+    "static_yara_hit_obfusc",
+    "static_yara_hit_persistence",
+    "static_yara_hit_recon",
+    "static_yara_hit_wallet",
+    "static_yara_skipped"
+  ],
+  "static_cols_sha256": "3a2f502f49dd653ee4f192516d92fe83da6721f585577f52c6e5e6e710524d33",
+  "proxy_validation": {
+    "전체": {
+      "rows": 113251,
+      "token_dup": 32290,
+      "vec_dup": 2917,
+      "both": 2909,
+      "vec_only": 8,
+      "token_only": 29381,
+      "recall_pct": 9.009,
+      "precision_pct": 99.726
+    },
+    "정상": {
+      "rows": 55063,
+      "token_dup": 1483,
+      "vec_dup": 18,
+      "both": 16,
+      "vec_only": 2,
+      "token_only": 1467,
+      "recall_pct": 1.079,
+      "precision_pct": 88.889
+    },
+    "악성": {
+      "rows": 58188,
+      "token_dup": 30807,
+      "vec_dup": 2899,
+      "both": 2893,
+      "vec_only": 6,
+      "token_only": 27914,
+      "recall_pct": 9.391,
+      "precision_pct": 99.793
+    }
+  },
+  "vec_only_degenerate_pct": 0.0,
+  "test_vs_dev": {
+    "전체": {
+      "test_rows": 28994,
+      "in_dev": 1221,
+      "pct": 4.211,
+      "degenerate": 0
+    },
+    "gem": {
+      "test_rows": 3638,
+      "in_dev": 540,
+      "pct": 14.843,
+      "degenerate": 0
+    },
+    "npm": {
+      "test_rows": 12524,
+      "in_dev": 585,
+      "pct": 4.671,
+      "degenerate": 0
+    },
+    "pypi": {
+      "test_rows": 12832,
+      "in_dev": 96,
+      "pct": 0.748,
+      "degenerate": 0
+    },
+    "_excl_degenerate": {
+      "test_rows": 28994,
+      "in_dev": 1221,
+      "pct": 4.211
+    }
+  },
+  "note": "test 피처만 사용. test 라벨은 읽지 않았고 라벨별 집계도 하지 않았다. 생태계별 집계만 냈다."
+}

@@ -1,0 +1,58 @@
+{
+  "tokens_rows": 117241,
+  "dev_rows": 117241,
+  "joined_rows": 117241,
+  "dev_without_tokens": 0,
+  "cnn_use_true": 113251,
+  "cnn_use_false": 3990,
+  "excluded_rows": 3990,
+  "excluded_by_reason": {
+    "empty_input": 3074,
+    "datadog_pypi_unverified": 639,
+    "datadog_pypi_unverified+empty_input": 277
+  },
+  "excluded_by_label": {
+    "1": 3190,
+    "0": 800
+  },
+  "excluded_by_ecosystem": {
+    "gem": 1547,
+    "pypi": 1453,
+    "npm": 990
+  },
+  "empty_input_rows": 0,
+  "rows_used": 113251,
+  "len_min": 2,
+  "len_max": 2048,
+  "len_mean": 1404.3127389603624,
+  "truncated_rows": 0,
+  "rows_with_<SEP_HOOK>": 79480,
+  "rows_with_<SEP_ENTRY>": 67896,
+  "rows_with_<SEP_BODY>": 82901,
+  "agg_only_present": [
+    "ecosystem",
+    "status",
+    "dist_format",
+    "version_malformed",
+    "seq_len",
+    "n_unk",
+    "cnn_use",
+    "exclude_reason",
+    "dedup_unit_id"
+  ],
+  "components": 85239,
+  "pos": 58188,
+  "folds": {
+    "0": 22624,
+    "1": 22660,
+    "2": 22769,
+    "3": 22569,
+    "4": 22629
+  },
+  "device": "cuda",
+  "fold_vocab_min_freq": 5,
+  "fold_vocab_note": "저장된 input_ids 는 이미 전역 어휘(min_freq=5, dev 전체)를 통과한 결과이므로 폴드별 재필터는 더 지우는 것만 가능하다. 비-UNK id 집합 자체가 전역 빈도를 담고 있어 누수를 줄이지만 제거하지는 않는다.",
+  "thr_at_fpr": -3.7460997104644775,
+  "tp_at_fpr": 57236,
+  "fp_at_fpr": 2753
+}

@@ -1,0 +1,495 @@
+{
+  "chosen_scheme": "C_train_zscore",
+  "rationale": "평가 폴드의 분포를 쓰지 않는 방식이어야 하고, 학습 폴드 통계로 표준화하는 것이 로지스틱 회귀 입력의 표준 처리이기 때문이다. 수치가 가장 높아서 고른 것이 아니다. A/B/D 는 민감도 분석으로 병기한다.",
+  "schemes": [
+    "A_transductive",
+    "B_train_ecdf",
+    "C_train_zscore",
+    "D_raw"
+  ],
+  "n_boot": 1000,
+  "boot_seed": 42,
+  "metrics": [
+    {
+      "cond": "원래",
+      "cnn": "global",
+      "model": "catboost_a",
+      "rows": 113251,
+      "auc": 0.9962405149720446,
+      "ap": 0.9971337675412534,
+      "recall_fpr0.05": 0.9872482298755757,
+      "recall_fpr0.01": 0.9643740977521138,
+      "recall_fpr0.002": 0.9081253866776655,
+      "recall_fpr0.001": 0.8746992507046126
+    },
+    {
+      "cond": "원래",
+      "cnn": "global",
+      "model": "cnn1d",
+      "rows": 113251,
+      "auc": 0.9968537513691251,
+      "ap": 0.9975398218170684,
+      "recall_fpr0.05": 0.9872138585275314,
+      "recall_fpr0.01": 0.9714889667972778,
+      "recall_fpr0.002": 0.9388190004811988,
+      "recall_fpr0.001": 0.9080910153296212
+    },
+    {
+      "cond": "원래",
+      "cnn": "global",
+      "model": "blend_C",
+      "rows": 113251,
+      "auc": 0.9984836441515554,
+      "ap": 0.9988225748869957,
+      "recall_fpr0.05": 0.9941912421805184,
+      "recall_fpr0.01": 0.9854781054512958,
+      "recall_fpr0.002": 0.9654911665635526,
+      "recall_fpr0.001": 0.9545954492335189
+    },
+    {
+      "cond": "원래",
+      "cnn": "global",
+      "model": "delta_cnn1d",
+      "rows": 113251,
+      "delta_recall_fpr0.05": -3.437134804429309e-05,
+      "lo": -0.0023737978220234627,
+      "hi": 0.0023510628760048244,
+      "significant": false
+    },
+    {
+      "cond": "원래",
+      "cnn": "global",
+      "model": "delta_A_transductive",
+      "rows": 113251,
+      "delta_recall_fpr0.05": 0.005980614559703001,
+      "lo": 0.004153509908564132,
+      "hi": 0.007852613038627573,
+      "significant": true
+    },
+    {
+      "cond": "원래",
+      "cnn": "global",
+      "model": "delta_B_train_ecdf",
+      "rows": 113251,
+      "delta_recall_fpr0.05": 0.0052244449027291084,
+      "lo": 0.0033765812860848204,
+      "hi": 0.007028156273655669,
+      "significant": true
+    },
+    {
+      "cond": "원래",
+      "cnn": "global",
+      "model": "delta_C_train_zscore",
+      "rows": 113251,
+      "delta_recall_fpr0.05": 0.006943012304942653,
+      "lo": 0.005094333883347851,
+      "hi": 0.00878206676761799,
+      "significant": true
+    },
+    {
+      "cond": "원래",
+      "cnn": "global",
+      "model": "delta_D_raw",
+      "rows": 113251,
+      "delta_recall_fpr0.05": 0.006874269608854067,
+      "lo": 0.005059745895134704,
+      "hi": 0.008716054834644934,
+      "significant": true
+    },
+    {
+      "cond": "중복 제외",
+      "cnn": "global",
+      "model": "catboost_a",
+      "rows": 80961,
+      "auc": 0.9930509325780559,
+      "ap": 0.9908226646811735,
+      "recall_fpr0.05": 0.9766991709579635,
+      "recall_fpr0.01": 0.9376574997260875,
+      "recall_fpr0.002": 0.8499689565757277,
+      "recall_fpr0.001": 0.8077498995653921
+    },
+    {
+      "cond": "중복 제외",
+      "cnn": "global",
+      "model": "cnn1d",
+      "rows": 80961,
+      "auc": 0.993730845461522,
+      "ap": 0.9912572521334969,
+      "recall_fpr0.05": 0.9733026551258172,
+      "recall_fpr0.01": 0.9421861875022826,
+      "recall_fpr0.002": 0.8864175888389759,
+      "recall_fpr0.001": 0.8485811329023776
+    },
+    {
+      "cond": "중복 제외",
+      "cnn": "global",
+      "model": "blend_C",
+      "rows": 80961,
+      "auc": 0.9969593680613162,
+      "ap": 0.9957822309930576,
+      "recall_fpr0.05": 0.9880939337496805,
+      "recall_fpr0.01": 0.9706000511303459,
+      "recall_fpr0.002": 0.9340053321646398,
+      "recall_fpr0.001": 0.914356670684051
+    },
+    {
+      "cond": "중복 제외",
+      "cnn": "global",
+      "model": "delta_cnn1d",
+      "rows": 80961,
+      "delta_recall_fpr0.05": -0.003396515832146396,
+      "lo": -0.007982096470770656,
+      "hi": 0.0014815067070475935,
+      "significant": false
+    },
+    {
+      "cond": "중복 제외",
+      "cnn": "global",
+      "model": "delta_A_transductive",
+      "rows": 80961,
+      "delta_recall_fpr0.05": 0.009605200686607529,
+      "lo": 0.0062546755918580195,
+      "hi": 0.013241583927807162,
+      "significant": true
+    },
+    {
+      "cond": "중복 제외",
+      "cnn": "global",
+      "model": "delta_B_train_ecdf",
+      "rows": 80961,
+      "delta_recall_fpr0.05": 0.008034768635185041,
+      "lo": 0.004503549342212654,
+      "hi": 0.011546659201611988,
+      "significant": true
+    },
+    {
+      "cond": "중복 제외",
+      "cnn": "global",
+      "model": "delta_C_train_zscore",
+      "rows": 80961,
+      "delta_recall_fpr0.05": 0.011394762791716917,
+      "lo": 0.007707717678039844,
+      "hi": 0.015409913555256676,
+      "significant": true
+    },
+    {
+      "cond": "중복 제외",
+      "cnn": "global",
+      "model": "delta_D_raw",
+      "rows": 80961,
+      "delta_recall_fpr0.05": 0.011285197764873467,
+      "lo": 0.0076536223039917,
+      "hi": 0.015272205415680367,
+      "significant": true
+    },
+    {
+      "cond": "폴드별 어휘",
+      "cnn": "foldvocab",
+      "model": "catboost_a",
+      "rows": 113251,
+      "auc": 0.9962405149720446,
+      "ap": 0.9971337675412534,
+      "recall_fpr0.05": 0.9872482298755757,
+      "recall_fpr0.01": 0.9643740977521138,
+      "recall_fpr0.002": 0.9081253866776655,
+      "recall_fpr0.001": 0.8746992507046126
+    },
+    {
+      "cond": "폴드별 어휘",
+      "cnn": "foldvocab",
+      "model": "cnn1d",
+      "rows": 113251,
+      "auc": 0.995920115275545,
+      "ap": 0.9968458633499225,
+      "recall_fpr0.05": 0.9836392383309274,
+      "recall_fpr0.01": 0.9647521825806008,
+      "recall_fpr0.002": 0.9338351550147796,
+      "recall_fpr0.001": 0.8991888361861552
+    },
+    {
+      "cond": "폴드별 어휘",
+      "cnn": "foldvocab",
+      "model": "blend_C",
+      "rows": 113251,
+      "auc": 0.9980118965725582,
+      "ap": 0.998499726249744,
+      "recall_fpr0.05": 0.9930569876950573,
+      "recall_fpr0.01": 0.9836220526569052,
+      "recall_fpr0.002": 0.9590637244792741,
+      "recall_fpr0.001": 0.9467931532274696
+    },
+    {
+      "cond": "폴드별 어휘",
+      "cnn": "foldvocab",
+      "model": "delta_cnn1d",
+      "rows": 113251,
+      "delta_recall_fpr0.05": -0.0036089915446483323,
+      "lo": -0.006386940790725862,
+      "hi": -0.0008312511337759037,
+      "significant": true
+    },
+    {
+      "cond": "폴드별 어휘",
+      "cnn": "foldvocab",
+      "model": "delta_A_transductive",
+      "rows": 113251,
+      "delta_recall_fpr0.05": 0.005138516532618431,
+      "lo": 0.0032308575458363355,
+      "hi": 0.0069602537530547475,
+      "significant": true
+    },
+    {
+      "cond": "폴드별 어휘",
+      "cnn": "foldvocab",
+      "model": "delta_B_train_ecdf",
+      "rows": 113251,
+      "delta_recall_fpr0.05": 0.004330789853578043,
+      "lo": 0.002392146405800805,
+      "hi": 0.006183080930220688,
+      "significant": true
+    },
+    {
+      "cond": "폴드별 어휘",
+      "cnn": "foldvocab",
+      "model": "delta_C_train_zscore",
+      "rows": 113251,
+      "delta_recall_fpr0.05": 0.005808757819481647,
+      "lo": 0.003944328223074301,
+      "hi": 0.00768092676212361,
+      "significant": true
+    },
+    {
+      "cond": "폴드별 어휘",
+      "cnn": "foldvocab",
+      "model": "delta_D_raw",
+      "rows": 113251,
+      "delta_recall_fpr0.05": 0.005740015123393172,
+      "lo": 0.003917752567332777,
+      "hi": 0.007630567925982764,
+      "significant": true
+    },
+    {
+      "cond": "둘 다",
+      "cnn": "foldvocab",
+      "model": "catboost_a",
+      "rows": 80961,
+      "auc": 0.9930509325780559,
+      "ap": 0.9908226646811735,
+      "recall_fpr0.05": 0.9766991709579635,
+      "recall_fpr0.01": 0.9376574997260875,
+      "recall_fpr0.002": 0.8499689565757277,
+      "recall_fpr0.001": 0.8077498995653921
+    },
+    {
+      "cond": "둘 다",
+      "cnn": "foldvocab",
+      "model": "cnn1d",
+      "rows": 80961,
+      "auc": 0.9918331746296802,
+      "ap": 0.9888253763114435,
+      "recall_fpr0.05": 0.9665461451371389,
+      "recall_fpr0.01": 0.9283079507687813,
+      "recall_fpr0.002": 0.8738906541032102,
+      "recall_fpr0.001": 0.8336437675760564
+    },
+    {
+      "cond": "둘 다",
+      "cnn": "foldvocab",
+      "model": "blend_C",
+      "rows": 80961,
+      "auc": 0.9959891654543556,
+      "ap": 0.994715379543657,
+      "recall_fpr0.05": 0.9857930681859683,
+      "recall_fpr0.01": 0.9669844052445126,
+      "recall_fpr0.002": 0.9242540447755743,
+      "recall_fpr0.001": 0.8993097403308864
+    },
+    {
+      "cond": "둘 다",
+      "cnn": "foldvocab",
+      "model": "delta_cnn1d",
+      "rows": 80961,
+      "delta_recall_fpr0.05": -0.010153025820824668,
+      "lo": -0.01658291167732844,
+      "hi": -0.004388949649695796,
+      "significant": true
+    },
+    {
+      "cond": "둘 다",
+      "cnn": "foldvocab",
+      "model": "delta_A_transductive",
+      "rows": 80961,
+      "delta_recall_fpr0.05": 0.007925203608341591,
+      "lo": 0.004470500565320149,
+      "hi": 0.011728740771393265,
+      "significant": true
+    },
+    {
+      "cond": "둘 다",
+      "cnn": "foldvocab",
+      "model": "delta_B_train_ecdf",
+      "rows": 80961,
+      "delta_recall_fpr0.05": 0.006318249881304583,
+      "lo": 0.002565025309546792,
+      "hi": 0.010067407291374026,
+      "significant": true
+    },
+    {
+      "cond": "둘 다",
+      "cnn": "foldvocab",
+      "model": "delta_C_train_zscore",
+      "rows": 80961,
+      "delta_recall_fpr0.05": 0.0090938972280048,
+      "lo": 0.005530029613777787,
+      "hi": 0.012793186191278607,
+      "significant": true
+    },
+    {
+      "cond": "둘 다",
+      "cnn": "foldvocab",
+      "model": "delta_D_raw",
+      "rows": 80961,
+      "delta_recall_fpr0.05": 0.0090938972280048,
+      "lo": 0.0054840388889357715,
+      "hi": 0.01275466529119881,
+      "significant": true
+    }
+  ],
+  "complementarity": [
+    {
+      "cond": "원래",
+      "cnn": "global",
+      "limit": 0.05,
+      "cat_missed": 742,
+      "cnn_caught": 504,
+      "added_fp": 2139
+    },
+    {
+      "cond": "원래",
+      "cnn": "global",
+      "limit": 0.01,
+      "cat_missed": 2073,
+      "cnn_caught": 1348,
+      "added_fp": 473
+    },
+    {
+      "cond": "원래",
+      "cnn": "global",
+      "limit": 0.002,
+      "cat_missed": 5346,
+      "cnn_caught": 3458,
+      "added_fp": 100
+    },
+    {
+      "cond": "원래",
+      "cnn": "global",
+      "limit": 0.001,
+      "cat_missed": 7291,
+      "cnn_caught": 4315,
+      "added_fp": 47
+    },
+    {
+      "cond": "중복 제외",
+      "cnn": "global",
+      "limit": 0.05,
+      "cat_missed": 638,
+      "cnn_caught": 405,
+      "added_fp": 2079
+    },
+    {
+      "cond": "중복 제외",
+      "cnn": "global",
+      "limit": 0.01,
+      "cat_missed": 1707,
+      "cnn_caught": 1013,
+      "added_fp": 458
+    },
+    {
+      "cond": "중복 제외",
+      "cnn": "global",
+      "limit": 0.002,
+      "cat_missed": 4108,
+      "cnn_caught": 2395,
+      "added_fp": 97
+    },
+    {
+      "cond": "중복 제외",
+      "cnn": "global",
+      "limit": 0.001,
+      "cat_missed": 5264,
+      "cnn_caught": 2809,
+      "added_fp": 45
+    },
+    {
+      "cond": "폴드별 어휘",
+      "cnn": "foldvocab",
+      "limit": 0.05,
+      "cat_missed": 742,
+      "cnn_caught": 452,
+      "added_fp": 2153
+    },
+    {
+      "cond": "폴드별 어휘",
+      "cnn": "foldvocab",
+      "limit": 0.01,
+      "cat_missed": 2073,
+      "cnn_caught": 1281,
+      "added_fp": 472
+    },
+    {
+      "cond": "폴드별 어휘",
+      "cnn": "foldvocab",
+      "limit": 0.002,
+      "cat_missed": 5346,
+      "cnn_caught": 3307,
+      "added_fp": 100
+    },
+    {
+      "cond": "폴드별 어휘",
+      "cnn": "foldvocab",
+      "limit": 0.001,
+      "cat_missed": 7291,
+      "cnn_caught": 3973,
+      "added_fp": 48
+    },
+    {
+      "cond": "둘 다",
+      "cnn": "foldvocab",
+      "limit": 0.05,
+      "cat_missed": 638,
+      "cnn_caught": 356,
+      "added_fp": 2095
+    },
+    {
+      "cond": "둘 다",
+      "cnn": "foldvocab",
+      "limit": 0.01,
+      "cat_missed": 1707,
+      "cnn_caught": 953,
+      "added_fp": 458
+    },
+    {
+      "cond": "둘 다",
+      "cnn": "foldvocab",
+      "limit": 0.002,
+      "cat_missed": 4108,
+      "cnn_caught": 2227,
+      "added_fp": 97
+    },
+    {
+      "cond": "둘 다",
+      "cnn": "foldvocab",
+      "limit": 0.001,
+      "cat_missed": 5264,
+      "cnn_caught": 2602,
+      "added_fp": 46
+    }
+  ],
+  "dev_only": true,
+  "inputs": {
+    "dup_audit/token_hashes.parquet": "3fb7fd175d7be4342f42b4abe34fc8e1304ed8b715d236459a7ff8980ec7027d",
+    "cnn_980103/cnn1d.parquet": "4a66694e4b97dc860a54858ad06005402a7693c0d069b4d6ed369eda4d5350a2",
+    "cnn_980508/cnn1d.parquet": "8dba9b2085c9f70619a418d750924b1104dfdfd4a883488ef0c24d7f94936ab6",
+    "test_eval/dev_oof_a_default_86.parquet": "acc344681a64bb9ccb1d4200ce46e71c2417074c8a1f2a6ed476f54e77d6fa8d"
+  }
+}

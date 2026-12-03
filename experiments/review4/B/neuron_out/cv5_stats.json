@@ -1,0 +1,176 @@
+{
+  "branch": "기존 가중치 사용 (재학습 없음)",
+  "folds": {
+    "0": {
+      "train_rows": 90627,
+      "eval_rows": 22624,
+      "ids_seen_in_train": 49183,
+      "ids_folded_to_unk": 1077,
+      "unk_pct_dev": 2.2635699684770993,
+      "unk_pct_test": 2.426722783700938,
+      "ckpt": "fold0_best.pt",
+      "ckpt_epoch": 7,
+      "ckpt_inner_ap": 0.9983377406147904,
+      "oof_rows_compared": 22624,
+      "oof_max_abs_diff": 0.0,
+      "oof_mean_abs_diff": 0.0,
+      "test_logit_mean": 2.5642433589680387,
+      "test_logit_std": 15.219205716633972
+    },
+    "1": {
+      "train_rows": 90591,
+      "eval_rows": 22660,
+      "ids_seen_in_train": 48894,
+      "ids_folded_to_unk": 1343,
+      "unk_pct_dev": 2.271814842556578,
+      "unk_pct_test": 2.426983815617024,
+      "ckpt": "fold1_best.pt",
+      "ckpt_epoch": 7,
+      "ckpt_inner_ap": 0.997913828415414,
+      "oof_rows_compared": 22660,
+      "oof_max_abs_diff": 0.0,
+      "oof_mean_abs_diff": 0.0,
+      "test_logit_mean": 1.167746497837099,
+      "test_logit_std": 15.511315104383042
+    },
+    "2": {
+      "train_rows": 90482,
+      "eval_rows": 22769,
+      "ids_seen_in_train": 49151,
+      "ids_folded_to_unk": 1132,
+      "unk_pct_dev": 2.2639786983117145,
+      "unk_pct_test": 2.433666232668828,
+      "ckpt": "fold2_best.pt",
+      "ckpt_epoch": 6,
+      "ckpt_inner_ap": 0.9969415470123795,
+      "oof_rows_compared": 22769,
+      "oof_max_abs_diff": 0.0,
+      "oof_mean_abs_diff": 0.0,
+      "test_logit_mean": 1.6285730980268827,
+      "test_logit_std": 13.194526779631417
+    },
+    "3": {
+      "train_rows": 90682,
+      "eval_rows": 22569,
+      "ids_seen_in_train": 49216,
+      "ids_folded_to_unk": 1012,
+      "unk_pct_dev": 2.263532458460632,
+      "unk_pct_test": 2.433359730677037,
+      "ckpt": "fold3_best.pt",
+      "ckpt_epoch": 3,
+      "ckpt_inner_ap": 0.9980061875505356,
+      "oof_rows_compared": 22569,
+      "oof_max_abs_diff": 0.0,
+      "oof_mean_abs_diff": 0.0,
+      "test_logit_mean": 1.654095963929757,
+      "test_logit_std": 9.973929428128923
+    },
+    "4": {
+      "train_rows": 90622,
+      "eval_rows": 22629,
+      "ids_seen_in_train": 49084,
+      "ids_folded_to_unk": 1150,
+      "unk_pct_dev": 2.2696435730975884,
+      "unk_pct_test": 2.426606582396358,
+      "ckpt": "fold4_best.pt",
+      "ckpt_epoch": 7,
+      "ckpt_inner_ap": 0.9980005609699159,
+      "oof_rows_compared": 22629,
+      "oof_max_abs_diff": 0.0,
+      "oof_mean_abs_diff": 0.0,
+      "test_logit_mean": 0.6851298918647822,
+      "test_logit_std": 14.354576371011449
+    }
+  },
+  "args": {
+    "dev_tokens": "/scratch/ACCOUNT/cnn/sequences_dev_L2048_slim.parquet",
+    "test_tokens": "/scratch/ACCOUNT/cnn/annex_f/sequences_L2048_test_slim.parquet",
+    "meta": "/scratch/ACCOUNT/cnn/cnn_meta_slim.parquet",
+    "labels": "/scratch/ACCOUNT/cnn/labels.parquet",
+    "folds": "/scratch/ACCOUNT/cnn/folds_slim.parquet",
+    "vocab_json": "/scratch/ACCOUNT/cnn/vocabulary.json",
+    "ckpt_dir": "/scratch/ACCOUNT/cnn/cnn_foldvocab_980508/ckpt",
+    "ref_oof": "/scratch/ACCOUNT/cnn/cnn_foldvocab_980508/cnn1d.parquet",
+    "token_col": "input_ids",
+    "out": "cv5_988756",
+    "seq_len": 2048,
+    "fold_vocab": 5,
+    "emb_dim": 128,
+    "n_filters": 128,
+    "kernels": [
+      3,
+      5,
+      7
+    ],
+    "dropout": 0.3,
+    "eval_batch": 512,
+    "n_folds": 5,
+    "oof_tol": 0.001,
+    "cpu": false,
+    "dry_run": false,
+    "vocab_size": 50000
+  },
+  "oof_reproduction": {
+    "rows": 113251,
+    "max_abs_diff": 0.0,
+    "mean_abs_diff": 0.0,
+    "tolerance": 0.001,
+    "passed": true
+  },
+  "per_fold_corr": [
+    [
+      1.0,
+      0.9809177177266533,
+      0.9838630784510602,
+      0.9865781263199427,
+      0.9812228079861159
+    ],
+    [
+      0.9809177177266533,
+      1.0,
+      0.9833895742800306,
+      0.982538365223288,
+      0.9817753010861564
+    ],
+    [
+      0.9838630784510602,
+      0.9833895742800306,
+      0.9999999999999999,
+      0.9843277192520827,
+      0.9870659135628044
+    ],
+    [
+      0.9865781263199428,
+      0.982538365223288,
+      0.9843277192520827,
+      1.0,
+      0.9847327789085318
+    ],
+    [
+      0.9812228079861159,
+      0.9817753010861564,
+      0.9870659135628044,
+      0.984732778908532,
+      1.0
+    ]
+  ],
+  "test_score": {
+    "n": 28994,
+    "mean": 1.5399577621253115,
+    "std": 13.560330517980331,
+    "quantiles": {
+      "1": -17.065361585617065,
+      "5": -15.347685861587523,
+      "25": -11.531999230384827,
+      "50": 0.023067780956625938,
+      "75": 13.406863784790039,
+      "95": 23.15114599227905,
+      "99": 26.597722625732423
+    },
+    "min": -20.696846580505373,
+    "max": 32.689217758178714,
+    "nan": 0,
+    "inf": 0
+  },
+  "single_fold_logit_std_mean": 13.65071067995776
+}

@@ -1,0 +1,15 @@
+{
+  "file": "folds_regroupR2_slim.parquet",
+  "sha256": "ba3c5a54a29a7c5c261416f889cf67fba05d2ca8f63e2936e913b83956159e59",
+  "bytes": 8270364,
+  "rows": 117241,
+  "columns": [
+    "sha256",
+    "split",
+    "fold",
+    "component_code"
+  ],
+  "n_groups": 66562,
+  "largest_group": 8738,
+  "source": "regroup/split_R2.parquet sha256 2062f85a2382f6bb57418d60ffa661087655faa5d3ccd0677849d3cd146c47e9"
+}

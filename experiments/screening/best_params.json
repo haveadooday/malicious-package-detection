@@ -1,0 +1,13 @@
+{
+  "depth": 12,
+  "learning_rate": 0.017093005279387917,
+  "l2_leaf_reg": 1.0514672394628661,
+  "border_count": 245,
+  "random_strength": 3.8990706708442326,
+  "grow_policy": "Depthwise",
+  "rsm": 0.5227586705023857,
+  "min_data_in_leaf": 32,
+  "bootstrap_type": "MVS",
+  "subsample": 0.5091591347892633,
+  "boosting_type": "Plain"
+}

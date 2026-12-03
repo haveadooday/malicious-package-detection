@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "release": "v2",
+  "checks": {
+    "sha256_unique": true,
+    "no_missing_keys": true,
+    "split_values": true,
+    "dev_folds_0_to_4": true,
+    "dev_group_one_fold": true,
+    "test_fold_null": true,
+    "dev_test_group_overlap_zero": true,
+    "dev_test_sha256_overlap_zero": true,
+    "cross_fold_sha256_overlap_zero": true,
+    "component_id_non_null": true,
+    "group_one_component": true,
+    "dev_component_one_fold": true,
+    "dev_test_component_overlap_zero": true,
+    "v1_all_original_columns_exact": true,
+    "split_fold_identical_to_v1": true,
+    "component_id_equals_union_find": true,
+    "all_v1_files_unchanged": true
+  },
+  "rows": 146235,
+  "group_count": 109801,
+  "component_count": 109794,
+  "components_with_multiple_group_ids": 7,
+  "rows_with_component_different_from_group": 9,
+  "v1_file_hashes_unchanged": {
+    "fold_assignment.parquet": "ac4a299f2cb455edf3000166f07c0428c0f6ba06011b83ea3da46483016c8162",
+    "validation_log.json": "36add90744a324a7464fcba999d1c9eb01f243bb4d19e50956ddb51a4f48ce8b",
+    "dev_fold_label_counts.csv": "8723d313600043cdb86f1f96c14e76e9af693430a7b48300366dea818a14dffe",
+    "quarantined_identifiers.csv": "8a601c145fda3542baa6cb2c037952449660cb01f7fe8ebf627a4a781c36fe89",
+    "label_summary_log.json": "2b14cad1705a86052ec7ac9014aa882165c4e19c6c310a6d728dc93555b329e2",
+    "split_label_counts.csv": "b22f664cef4a3a7178500a30f34d0fa5a85dacdb7e26d99dd86277153889d2f7",
+    "code_test_log.txt": "ff70ba502aeca56d4a9cf37e5b2a29fa5ad9f75ddc3bf5e3edce134c14c7a9c4"
+  },
+  "v1_fold_assignment_sha256": "ac4a299f2cb455edf3000166f07c0428c0f6ba06011b83ea3da46483016c8162",
+  "output_sha256": "9402941f5dd18788236585421d14417a7c9a1e84bd10ed418f68c5b201d760be",
+  "inputs": {
+    "/Users/hsol/Desktop/수업/1학년 2학기/참빛설계학기/11.3/악성_출처간_sha256_중복.csv": "c68f30c3c4aaf3f85a0c27303da30f2e1fa227fc1c50b99492c467c5b13871fb",
+    "/Users/hsol/Desktop/수업/1학년 2학기/참빛설계학기/11.3/정상_악성_라벨충돌.csv": "a2b3c07df82fea7c28042bada90ca0584d904764a2d620de68f935dd912f3416"
+  },
+  "schema": [
+    "sha256",
+    "group_id",
+    "component_id",
+    "split",
+    "fold"
+  ],
+  "pandas_version": "2.3.3"
+}

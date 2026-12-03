@@ -1,0 +1,22 @@
+{
+  "rows": 2501,
+  "status_counts": {
+    "empty_or_unreadable_input": 1,
+    "no_target_file": 2,
+    "ok": 2498
+  },
+  "no_tokens_by_ecosystem": {
+    "pypi": 3
+  },
+  "rows_by_ecosystem": {
+    "pypi": 2501
+  },
+  "max_id": 49951,
+  "output_sha256": "4642640b6b4e5b14d93f1b57de89d35080736efa4291b6693a0cbe809592462d",
+  "length": 2048,
+  "vocab_sha256": "b0296b5c80b5dad42081dafa496258ce4af9bd231f86d6bbb2463b2b24d6dcd8",
+  "vocab_size": 50000,
+  "vocab_layout": "list:tokens",
+  "code_sha256": "42f7e959200b59da34233f34ffe068b543efa2f71728b377ded31c79d8f88fe2",
+  "manifest_sha256": "0686efd91f17f2a02558d2305240220b35e2c259b4fd780849fe757bea669bf7"
+}

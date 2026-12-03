@@ -1,0 +1,29 @@
+{
+  "dev_sample_rows": 1012,
+  "server_ref_empty": 99,
+  "server_ref_empty_datadog_pypi": 2,
+  "server_ref_empty_not_datadog_pypi": 97,
+  "detail": {
+    "not_datadog_pypi": {
+      "rows": 97,
+      "local_record": 97,
+      "no_local_record": 0,
+      "local_no_tokens": 97,
+      "local_has_tokens": 0,
+      "local_status": {
+        "no_target_file": 53,
+        "empty_or_unreadable_input": 44
+      }
+    },
+    "datadog_pypi": {
+      "rows": 2,
+      "local_record": 2,
+      "no_local_record": 0,
+      "local_no_tokens": 0,
+      "local_has_tokens": 2,
+      "local_status": {
+        "ok": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "rows": 2683,
+  "status_counts": {
+    "archive_size_limit": 2,
+    "empty_or_unreadable_input": 2,
+    "no_target_file": 29,
+    "ok": 2650
+  },
+  "no_tokens_by_ecosystem": {
+    "pypi": 33
+  },
+  "rows_by_ecosystem": {
+    "pypi": 2683
+  },
+  "max_id": 49996,
+  "output_sha256": "39d75891950a0a512d2c3dc5fd1d0253a1ee0b4786e70c888bd79ed00b92f60e",
+  "length": 2048,
+  "vocab_sha256": "b0296b5c80b5dad42081dafa496258ce4af9bd231f86d6bbb2463b2b24d6dcd8",
+  "vocab_size": 50000,
+  "vocab_layout": "list:tokens",
+  "code_sha256": "42f7e959200b59da34233f34ffe068b543efa2f71728b377ded31c79d8f88fe2",
+  "manifest_sha256": "b3cf0221c1f8e2240339972654d1c6b68f4703ef39fa40ee3cbe76f3ac3d1d53"
+}

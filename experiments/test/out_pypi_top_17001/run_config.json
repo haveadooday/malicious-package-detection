@@ -1,0 +1,9 @@
+{
+  "length": 2048,
+  "vocab_sha256": "b0296b5c80b5dad42081dafa496258ce4af9bd231f86d6bbb2463b2b24d6dcd8",
+  "vocab_size": 50000,
+  "vocab_layout": "list:tokens",
+  "code_sha256": "42f7e959200b59da34233f34ffe068b543efa2f71728b377ded31c79d8f88fe2",
+  "manifest_sha256": "9c5111bf4af23fbc30599f48efc57b78afe55c0835bd84d311d540eb58af0afc",
+  "rows": 2387
+}

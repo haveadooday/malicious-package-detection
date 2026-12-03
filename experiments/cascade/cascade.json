@@ -1,0 +1,305 @@
+{
+  "stage1": {
+    "model": "b_static_name_37",
+    "limit": 0.005,
+    "thresholds": {
+      "gem": 0.8681404339922544,
+      "npm": 0.9517801152951536,
+      "pypi": 0.6617718504832247
+    },
+    "summary": {
+      "전체": {
+        "rows": 117241,
+        "passed": 53421,
+        "pass_pct": 45.565,
+        "passed_pos": 53142,
+        "passed_neg": 279,
+        "pos_share_in_passed": 99.478,
+        "pos_total": 61378,
+        "neg_total": 55863,
+        "pos_lost_at_stage1": 8236,
+        "pos_lost_pct": 13.418
+      },
+      "gem": {
+        "rows": 14829,
+        "passed": 2802,
+        "pass_pct": 18.895,
+        "passed_pos": 2742,
+        "passed_neg": 60,
+        "pos_share_in_passed": 97.859,
+        "pos_total": 2825,
+        "neg_total": 12004,
+        "pos_lost_at_stage1": 83,
+        "pos_lost_pct": 2.938
+      },
+      "npm": {
+        "rows": 51221,
+        "passed": 37288,
+        "pass_pct": 72.798,
+        "passed_pos": 37250,
+        "passed_neg": 38,
+        "pos_share_in_passed": 99.898,
+        "pos_total": 43613,
+        "neg_total": 7608,
+        "pos_lost_at_stage1": 6363,
+        "pos_lost_pct": 14.59
+      },
+      "pypi": {
+        "rows": 51191,
+        "passed": 13331,
+        "pass_pct": 26.042,
+        "passed_pos": 13150,
+        "passed_neg": 181,
+        "pos_share_in_passed": 98.642,
+        "pos_total": 14940,
+        "neg_total": 36251,
+        "pos_lost_at_stage1": 1790,
+        "pos_lost_pct": 11.981
+      }
+    }
+  },
+  "stage2": {
+    "model": "a_default_86",
+    "limits": [
+      0.002,
+      0.001
+    ],
+    "fpr_denominator": "해당 생태계 전체 정상 (1단 탈락 포함)",
+    "rows": [
+      {
+        "mode": "as_is",
+        "stage2_limit": 0.002,
+        "recall_all": 0.856837954967578,
+        "fpr_all_benign": 0.001987003920305032,
+        "tp": 52591,
+        "fp": 111,
+        "thresholds": {
+          "gem": 0.8853130901730063,
+          "npm": 0.9193012585549156,
+          "pypi": 0.6352402171110992
+        },
+        "recall_gem": 0.9653097345132743,
+        "fpr_all_gem": 0.001999333555481506,
+        "fpr_passed_gem": 0.4,
+        "fp_gem": 24,
+        "insufficient_gem": false,
+        "recall_npm": 0.8450462018205581,
+        "fpr_all_npm": 0.001971608832807571,
+        "fpr_passed_npm": 0.39473684210526316,
+        "fp_npm": 15,
+        "insufficient_npm": true,
+        "recall_pypi": 0.8707496653279786,
+        "fpr_all_pypi": 0.001986152106148796,
+        "fpr_passed_pypi": 0.39779005524861877,
+        "fp_pypi": 72,
+        "insufficient_pypi": false
+      },
+      {
+        "mode": "as_is",
+        "stage2_limit": 0.001,
+        "recall_all": 0.8132392714001759,
+        "fpr_all_benign": 0.0009845514920430339,
+        "tp": 49915,
+        "fp": 55,
+        "thresholds": {
+          "gem": 0.9625256853688192,
+          "npm": 0.986450635318745,
+          "pypi": 0.821747625101157
+        },
+        "recall_gem": 0.9352212389380531,
+        "fpr_all_gem": 0.000999666777740753,
+        "fpr_passed_gem": 0.2,
+        "fp_gem": 12,
+        "insufficient_gem": true,
+        "recall_npm": 0.7926764955403205,
+        "fpr_all_npm": 0.0009200841219768665,
+        "fpr_passed_npm": 0.18421052631578946,
+        "fp_npm": 7,
+        "insufficient_npm": true,
+        "recall_pypi": 0.8502008032128514,
+        "fpr_all_pypi": 0.000993076053074398,
+        "fpr_passed_pypi": 0.19889502762430938,
+        "fp_pypi": 36,
+        "insufficient_pypi": false
+      },
+      {
+        "mode": "alert",
+        "stage2_limit": 0.002,
+        "recall_all": 0.8537260907817134,
+        "fpr_all_benign": 0.001987003920305032,
+        "tp": 52400,
+        "fp": 111,
+        "thresholds": {
+          "gem": 0.8853130901730063,
+          "npm": 0.9482421180973765,
+          "pypi": 0.6399158713209481
+        },
+        "recall_gem": 0.9653097345132743,
+        "fpr_all_gem": 0.001999333555481506,
+        "fpr_passed_gem": 0.4,
+        "fp_gem": 24,
+        "insufficient_gem": false,
+        "recall_npm": 0.8405292000091715,
+        "fpr_all_npm": 0.001971608832807571,
+        "fpr_passed_npm": 0.39473684210526316,
+        "fp_npm": 15,
+        "insufficient_npm": true,
+        "recall_pypi": 0.8711512717536813,
+        "fpr_all_pypi": 0.001986152106148796,
+        "fpr_passed_pypi": 0.39779005524861877,
+        "fp_pypi": 72,
+        "insufficient_pypi": false
+      },
+      {
+        "mode": "alert",
+        "stage2_limit": 0.001,
+        "recall_all": 0.7822020919547721,
+        "fpr_all_benign": 0.0009845514920430339,
+        "tp": 48010,
+        "fp": 55,
+        "thresholds": {
+          "gem": 0.9625256853688192,
+          "npm": 0.9951127640489502,
+          "pypi": 0.8251524949072306
+        },
+        "recall_gem": 0.9355752212389381,
+        "fpr_all_gem": 0.000999666777740753,
+        "fpr_passed_gem": 0.2,
+        "fp_gem": 12,
+        "insufficient_gem": true,
+        "recall_npm": 0.7482860614954256,
+        "fpr_all_npm": 0.0009200841219768665,
+        "fpr_passed_npm": 0.18421052631578946,
+        "fp_npm": 7,
+        "insufficient_npm": true,
+        "recall_pypi": 0.8522088353413655,
+        "fpr_all_pypi": 0.000993076053074398,
+        "fpr_passed_pypi": 0.19889502762430938,
+        "fp_pypi": 36,
+        "insufficient_pypi": false
+      },
+      {
+        "mode": "fallback_b",
+        "stage2_limit": 0.002,
+        "recall_all": 0.8537260907817134,
+        "fpr_all_benign": 0.001987003920305032,
+        "tp": 52400,
+        "fp": 111,
+        "thresholds": {
+          "gem": 0.8853130901730063,
+          "npm": 0.9482421180973765,
+          "pypi": 0.6399158713209481
+        },
+        "recall_gem": 0.9653097345132743,
+        "fpr_all_gem": 0.001999333555481506,
+        "fpr_passed_gem": 0.4,
+        "fp_gem": 24,
+        "insufficient_gem": false,
+        "recall_npm": 0.8405292000091715,
+        "fpr_all_npm": 0.001971608832807571,
+        "fpr_passed_npm": 0.39473684210526316,
+        "fp_npm": 15,
+        "insufficient_npm": true,
+        "recall_pypi": 0.8711512717536813,
+        "fpr_all_pypi": 0.001986152106148796,
+        "fpr_passed_pypi": 0.39779005524861877,
+        "fp_pypi": 72,
+        "insufficient_pypi": false
+      },
+      {
+        "mode": "fallback_b",
+        "stage2_limit": 0.001,
+        "recall_all": 0.8142982827723289,
+        "fpr_all_benign": 0.0009845514920430339,
+        "tp": 49980,
+        "fp": 55,
+        "thresholds": {
+          "gem": 0.9625256853688192,
+          "npm": 0.986450635318745,
+          "pypi": 0.8184112165562611
+        },
+        "recall_gem": 0.9355752212389381,
+        "fpr_all_gem": 0.000999666777740753,
+        "fpr_passed_gem": 0.2,
+        "fp_gem": 12,
+        "insufficient_gem": true,
+        "recall_npm": 0.7937082979845459,
+        "fpr_all_npm": 0.0009200841219768665,
+        "fpr_passed_npm": 0.18421052631578946,
+        "fp_npm": 7,
+        "insufficient_npm": true,
+        "recall_pypi": 0.8514725568942436,
+        "fpr_all_pypi": 0.000993076053074398,
+        "fpr_passed_pypi": 0.19889502762430938,
+        "fp_pypi": 36,
+        "insufficient_pypi": false
+      }
+    ]
+  },
+  "solo": [
+    {
+      "mode": "(b) 단독",
+      "stage2_limit": 0.002,
+      "threshold": 0.9266847744121096,
+      "recall_all": 0.8568216624849294,
+      "fpr_all_benign": 0.001987003920305032,
+      "tp": 52590,
+      "fp": 111,
+      "recall_gem": 0.9614159292035398,
+      "recall_npm": 0.877697016944489,
+      "recall_pypi": 0.7761044176706827
+    },
+    {
+      "mode": "(b) 단독",
+      "stage2_limit": 0.001,
+      "threshold": 0.9652409204976806,
+      "recall_all": 0.8108605689334941,
+      "fpr_all_benign": 0.0009845514920430339,
+      "tp": 49769,
+      "fp": 55,
+      "recall_gem": 0.9334513274336284,
+      "recall_npm": 0.8335588012748493,
+      "recall_pypi": 0.7214190093708166
+    },
+    {
+      "mode": "(a) 단독",
+      "stage2_limit": 0.002,
+      "threshold": 0.9027026171019289,
+      "recall_all": 0.9072306037994069,
+      "fpr_all_benign": 0.001987003920305032,
+      "tp": 55684,
+      "fp": 111,
+      "recall_gem": 0.9709734513274336,
+      "recall_npm": 0.9258936555614152,
+      "recall_pypi": 0.8406961178045516
+    },
+    {
+      "mode": "(a) 단독",
+      "stage2_limit": 0.001,
+      "threshold": 0.9515769703938233,
+      "recall_all": 0.8749877806380136,
+      "fpr_all_benign": 0.0009845514920430339,
+      "tp": 53705,
+      "fp": 55,
+      "recall_gem": 0.9507964601769912,
+      "recall_npm": 0.8976910554192558,
+      "recall_pypi": 0.7943775100401607
+    }
+  ],
+  "stage1_lost_pos": 8236,
+  "stage1_lost_pos_pct": 13.418,
+  "dyn_is_missing": {
+    "rows": 10141,
+    "neg": 4487,
+    "pos": 5654,
+    "passed_stage1": 4742
+  },
+  "dev_only": true,
+  "min_fp_for_sufficiency": 20,
+  "note": "dev OOF 만으로 정했다. test 를 보고 고르거나 조정하지 않았다. 주 결과(전역 임계값 단독)를 대체하지 않는 사후 분석이다.",
+  "inputs": {
+    "test_eval/dev_oof_a_default_86.parquet": "acc344681a64bb9ccb1d4200ce46e71c2417074c8a1f2a6ed476f54e77d6fa8d",
+    "test_eval/dev_oof_b_static_name_37.parquet": "5b2cb12db3cc553d01610b1faecc5e515c84f698352339e7f09f7fa22b965003",
+    "eco_thresholds/eco_thresholds_b.json": "527e24060b56d372702b8e56f36cad0678112f4a84d06f3f6956d90f56fe491d"
+  }
+}

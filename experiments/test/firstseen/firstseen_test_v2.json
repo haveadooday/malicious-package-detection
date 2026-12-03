@@ -1,0 +1,124 @@
+{
+  "hash_method": "np.asarray(input_ids, dtype=np.int32).tobytes() 의 sha256 앞 32자, PRE=512 (token_dup_audit.py 와 동일)",
+  "dev_definition": "dup_other_fold=False — 같은 seq_hash 가 dev 의 다른 폴드에 없는 행 (80,961건, 앞512 기준 78,895건)",
+  "test_definition": "비교 집합(dev)의 어느 행과도 seq_hash 가 같지 않은 행. 폴드 구조를 쓰지 않는다.",
+  "compare_set": {
+    "dup_audit_rows": 113251,
+    "datadog_pypi_added": 891,
+    "total": 114142
+  },
+  "dev_datadog_pypi": {
+    "processed": 916,
+    "with_tokens": 891,
+    "without_tokens": 25
+  },
+  "rule_excluded_test": 236,
+  "results": {
+    "main_full": [
+      {
+        "ecosystem": "gem",
+        "rows": 3257,
+        "first_seen": 2952,
+        "same_as_dev": 305
+      },
+      {
+        "ecosystem": "npm",
+        "rows": 12314,
+        "first_seen": 6782,
+        "same_as_dev": 5532
+      },
+      {
+        "ecosystem": "pypi",
+        "rows": 12429,
+        "first_seen": 9910,
+        "same_as_dev": 2519
+      }
+    ],
+    "sens_a_full": [
+      {
+        "ecosystem": "gem",
+        "rows": 3257,
+        "first_seen": 2952,
+        "same_as_dev": 305
+      },
+      {
+        "ecosystem": "npm",
+        "rows": 12314,
+        "first_seen": 6782,
+        "same_as_dev": 5532
+      },
+      {
+        "ecosystem": "pypi",
+        "rows": 12658,
+        "first_seen": 10034,
+        "same_as_dev": 2624
+      }
+    ],
+    "sens_b_pre": [
+      {
+        "ecosystem": "gem",
+        "rows": 3257,
+        "first_seen": 2840,
+        "same_as_dev": 417
+      },
+      {
+        "ecosystem": "npm",
+        "rows": 12314,
+        "first_seen": 6485,
+        "same_as_dev": 5829
+      },
+      {
+        "ecosystem": "pypi",
+        "rows": 12429,
+        "first_seen": 9710,
+        "same_as_dev": 2719
+      }
+    ],
+    "sens_ab_pre": [
+      {
+        "ecosystem": "gem",
+        "rows": 3257,
+        "first_seen": 2840,
+        "same_as_dev": 417
+      },
+      {
+        "ecosystem": "npm",
+        "rows": 12314,
+        "first_seen": 6485,
+        "same_as_dev": 5829
+      },
+      {
+        "ecosystem": "pypi",
+        "rows": 12658,
+        "first_seen": 9830,
+        "same_as_dev": 2828
+      }
+    ]
+  },
+  "composition": [
+    {
+      "ecosystem": "gem",
+      "total": 3638,
+      "first_seen": 2952,
+      "same_as_dev": 305,
+      "no_tokens": 381,
+      "rule_excluded": 0
+    },
+    {
+      "ecosystem": "npm",
+      "total": 12524,
+      "first_seen": 6782,
+      "same_as_dev": 5532,
+      "no_tokens": 210,
+      "rule_excluded": 0
+    },
+    {
+      "ecosystem": "pypi",
+      "total": 12832,
+      "first_seen": 9910,
+      "same_as_dev": 2519,
+      "no_tokens": 174,
+      "rule_excluded": 229
+    }
+  ]
+}

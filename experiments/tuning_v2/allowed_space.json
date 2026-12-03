@@ -1,0 +1,17 @@
+{
+  "grow_policy": [
+    "SymmetricTree",
+    "Depthwise",
+    "Lossguide"
+  ],
+  "bootstrap_type": [
+    "MVS",
+    "Bayesian",
+    "Bernoulli"
+  ],
+  "rsm_policies": [
+    "SymmetricTree",
+    "Depthwise",
+    "Lossguide"
+  ]
+}

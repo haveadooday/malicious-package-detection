@@ -1,0 +1,92 @@
+{
+  "method": "np.asarray(input_ids, dtype=np.int32).tobytes() 의 sha256 앞 32자, PRE=512 (token_dup_audit.py 와 동일)",
+  "test_rows": 28994,
+  "dev_hash_rows": 113251,
+  "dev_hash_source": "dup_audit/token_hashes.parquet (cnn_use=true 113,251행)",
+  "limitation": "dev 117,241행 중 cnn_use=false 3,990행의 토큰열 해시는 로컬에 없다. 그 행과 같은 test 행은 first-seen 으로 잡힐 수 있다.",
+  "results": {
+    "all_full": [
+      {
+        "ecosystem": "gem",
+        "rows": 3638,
+        "first_seen": 3333,
+        "same_as_dev": 305
+      },
+      {
+        "ecosystem": "npm",
+        "rows": 12524,
+        "first_seen": 6992,
+        "same_as_dev": 5532
+      },
+      {
+        "ecosystem": "pypi",
+        "rows": 12832,
+        "first_seen": 10253,
+        "same_as_dev": 2579
+      }
+    ],
+    "all_pre": [
+      {
+        "ecosystem": "gem",
+        "rows": 3638,
+        "first_seen": 3221,
+        "same_as_dev": 417
+      },
+      {
+        "ecosystem": "npm",
+        "rows": 12524,
+        "first_seen": 6695,
+        "same_as_dev": 5829
+      },
+      {
+        "ecosystem": "pypi",
+        "rows": 12832,
+        "first_seen": 10053,
+        "same_as_dev": 2779
+      }
+    ],
+    "tok_full": [
+      {
+        "ecosystem": "gem",
+        "rows": 3257,
+        "first_seen": 2952,
+        "same_as_dev": 305
+      },
+      {
+        "ecosystem": "npm",
+        "rows": 12314,
+        "first_seen": 6782,
+        "same_as_dev": 5532
+      },
+      {
+        "ecosystem": "pypi",
+        "rows": 12658,
+        "first_seen": 10079,
+        "same_as_dev": 2579
+      }
+    ],
+    "tok_pre": [
+      {
+        "ecosystem": "gem",
+        "rows": 3257,
+        "first_seen": 2840,
+        "same_as_dev": 417
+      },
+      {
+        "ecosystem": "npm",
+        "rows": 12314,
+        "first_seen": 6485,
+        "same_as_dev": 5829
+      },
+      {
+        "ecosystem": "pypi",
+        "rows": 12658,
+        "first_seen": 9879,
+        "same_as_dev": 2779
+      }
+    ]
+  },
+  "empty_rows": 765,
+  "empty_unique_seq_hash": 1,
+  "empty_hash_in_dev": false
+}

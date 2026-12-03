@@ -1,0 +1,22 @@
+{
+  "rows": 2918,
+  "status_counts": {
+    "empty_or_unreadable_input": 1,
+    "no_target_file": 25,
+    "ok": 2892
+  },
+  "no_tokens_by_ecosystem": {
+    "gem": 26
+  },
+  "rows_by_ecosystem": {
+    "gem": 2918
+  },
+  "max_id": 49989,
+  "output_sha256": "04646804277acd7d117c871e0a6fbe54c8b37b03625f4b80041d1733615f3d04",
+  "length": 2048,
+  "vocab_sha256": "b0296b5c80b5dad42081dafa496258ce4af9bd231f86d6bbb2463b2b24d6dcd8",
+  "vocab_size": 50000,
+  "vocab_layout": "list:tokens",
+  "code_sha256": "42f7e959200b59da34233f34ffe068b543efa2f71728b377ded31c79d8f88fe2",
+  "manifest_sha256": "16279477453c5f4681a42708033b9d831e82b58eb8e61813dae3da3218fdfe42"
+}

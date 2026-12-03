@@ -1,0 +1,2 @@
+depth,learning_rate,l2_leaf_reg,iterations,border_count,random_strength,bagging_temperature
+9,0.08151263359851084,1.5481143887673643,2300,131,0.5449307352860284,0.2820558187856465

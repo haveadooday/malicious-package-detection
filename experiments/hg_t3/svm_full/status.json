@@ -1,0 +1,53 @@
+{
+  "folds_done": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "times": {
+    "0": {
+      "fit_sec": 94.1,
+      "pred_sec": 22.2,
+      "n_sv": 18377,
+      "sv_ratio_pct": 19.59
+    },
+    "1": {
+      "fit_sec": 91.8,
+      "pred_sec": 21.8,
+      "n_sv": 18083,
+      "sv_ratio_pct": 19.28
+    },
+    "2": {
+      "fit_sec": 92.9,
+      "pred_sec": 21.7,
+      "n_sv": 18049,
+      "sv_ratio_pct": 19.24
+    },
+    "3": {
+      "fit_sec": 92.2,
+      "pred_sec": 21.6,
+      "n_sv": 17948,
+      "sv_ratio_pct": 19.14
+    },
+    "4": {
+      "fit_sec": 92.0,
+      "pred_sec": 21.7,
+      "n_sv": 18056,
+      "sv_ratio_pct": 19.25
+    }
+  },
+  "cache_mb": 200000,
+  "complete": true,
+  "seed": 42,
+  "n_features": 86,
+  "preprocessing": [
+    "범주형 static_parse_method: 학습 폴드 4개 범주, 미지=-1",
+    "수치 결측 -> 학습 폴드 중위수 (전량결측 열은 0)",
+    "학습 폴드 평균·표준편차로 표준화",
+    "범주형을 one-hot 4열로 확장 -> 총 89열"
+  ],
+  "model": "sklearn SVC(kernel=rbf, C=1.0, gamma=scale, probability=False), score=decision_function",
+  "dev_only": true
+}

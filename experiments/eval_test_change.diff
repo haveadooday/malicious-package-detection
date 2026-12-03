@@ -1,0 +1,51 @@
+--- eval_test_1st_read.py	2026-11-13 12:52:55.000000000 +0900
++++ eval_test.py	2026-11-14 16:17:04.000000000 +0900
+@@ -42,7 +42,8 @@
+ NAME_FILE = {"a_default_86": "name_features.parquet",
+              "c_static_name_old_37": "name_features.parquet",
+              "d_full_name_new_86": "name_features_self_excluded.parquet",
+-             "b_static_name_37": "name_features_self_excluded.parquet"}
++             "b_static_name_37": "name_features_self_excluded.parquet",
++             "e_tuned_86": "name_features.parquet"}
+ 
+ 
+ def sha256_file(p):
+@@ -237,6 +238,11 @@
+ 
+     with open(a.freeze, encoding="utf-8") as f:
+         info = json.load(f)
++    order = [n for n in ORDER if n in info["models"]] +             [n for n in info["models"] if n not in ORDER]
++    miss = [n for n in order if n not in NAME_FILE]
++    if miss:
++        sys.exit(f"이름 피처 출처가 정해지지 않은 모델: {miss}")
++    print(f"평가 대상 {len(order)}개: {order}")
+     print(f"고정 입력 {a.freeze} sha256 {sha256_file(a.freeze)}")
+ 
+     if a.mode == "test":
+@@ -280,7 +286,7 @@
+           f"묶음당 1행 {dstat['kept']:,}단위 (제거 {dstat['dropped']:,})")
+ 
+     results, preds = {}, {}
+-    for name in ORDER:
++    for name in order:
+         m = info["models"][name]
+         feats, cats = m["features"], m["cat_features"]
+         thrs = {k: v["threshold"] for k, v in m["thresholds"].items()}
+@@ -329,7 +335,7 @@
+     # 예행연습 검증: 해당 폴드의 OOF 지표와 일치해야 한다
+     checks = {}
+     if a.mode == "rehearse":
+-        for name in ORDER:
++        for name in order:
+             op = os.path.join(os.path.dirname(a.freeze), f"dev_oof_{name}.parquet")
+             if not os.path.exists(op):
+                 continue
+@@ -360,7 +366,7 @@
+         json.dump(summary, f, ensure_ascii=False, indent=2)
+ 
+     rows = []
+-    for name in ORDER:
++    for name in order:
+         for blk in ("all_rows", "dedup_one_per_group"):
+             b = results[name][blk]
+             base = {"model": name, "block": blk, "rows": b["rows"],

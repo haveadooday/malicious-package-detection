@@ -1,0 +1,19 @@
+# 자료와 모델은 공개 저장소에 올리지 않는다
+*.parquet
+*.npy
+*.pt
+*.cbm
+*.sqlite
+*.db
+*.out
+*.err
+*.log
+__pycache__/
+*.tgz
+*.tar.gz
+*.whl
+*.gem
+*.zip
+.env
+*.pem
+*.key
